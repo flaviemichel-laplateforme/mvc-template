@@ -32,7 +32,7 @@ class HomeController extends BaseController
     public function about(): void
     {
         $this->render('home/about', [
-            'title' => "à propos de nous !!"
+            'title' => "À propos de nous !!"
         ]);
     }
 }
